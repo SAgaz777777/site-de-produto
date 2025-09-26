@@ -1,0 +1,332 @@
+.logo-site {
+    display: block;
+    margin: 0 auto 10px auto;
+    max-width: 120px;
+    height: auto;
+}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #f7f7f7;
+    color: #222;
+}
+header {
+    background: #232323;
+    color: #fff;
+    padding: 1.5rem 0 1rem 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+header h1 {
+    margin: 0;
+    text-align: center;
+    font-size: 2.3rem;
+    letter-spacing: 2px;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 0;
+    margin: 1rem 0 0 0;
+    list-style: none;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.08rem;
+    transition: color 0.2s;
+}
+nav ul li a:hover {
+    color: #4ecdc4;
+}
+main {
+    max-width: 1120px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+section {
+    margin-bottom: 3.5rem;
+}
+h2 {
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 1.2rem;
+    letter-spacing: 1.2px;
+    text-align: center;
+}
+.descontos {
+    background: #e9f7f7;
+    padding: 2rem 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(80,200,200,0.04);
+}
+.desconto-banner {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+}
+.desconto-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(50,180,180,0.10);
+}
+.desconto-porcentagem {
+    display: inline-block;
+    background: #ff5353;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.35rem;
+    padding: 0.5rem 1.1rem;
+    border-radius: 8px;
+    margin-bottom: 0.4rem;
+}
+.desconto-btn {
+    display: inline-block;
+    margin-top: 0.9rem;
+    padding: 0.6rem 1.4rem;
+    background: #222;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: background 0.2s;
+}
+.desconto-btn:hover {
+    background: #4ecdc4;
+    color: #232323;
+}
+.descontos-lista li {
+    background: #fff;
+    padding: 1rem 1.5rem;
+    border-radius: 9px;
+    box-shadow: 0 1px 6px rgba(80,200,200,0.04);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-width: 260px;
+}
+.desconto-produto-img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(80,200,200,0.08);
+}
+.preco-desconto {
+    color: #ff5353;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.feedbacks {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(80,200,200,0.04);
+    padding: 2rem 1.5rem;
+}
+.feedbacks-container {
+    display: flex;
+    gap: 2.2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.feedback {
+    background: #e9f7f7;
+    padding: 1.3rem 1.2rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 270px;
+    box-shadow: 0 1px 6px rgba(80,200,200,0.06);
+}
+.feedback-img {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 0.7rem;
+    border: 3px solid #4ecdc4;
+}
+.feedback-text {
+    font-style: italic;
+    color: #222;
+    text-align: center;
+    margin-bottom: 0.6rem;
+    font-size: 1.06rem;
+}
+.feedback-author {
+    font-size: 0.97rem;
+    color: #00796b;
+    font-weight: bold;
+    opacity: 0.85;
+}
+.produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+.produto {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(190,190,190,0.09);
+    padding: 1.2rem 1.1rem 1.5rem 1.1rem;
+    width: 235px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+.produto:hover {
+    box-shadow: 0 4px 20px rgba(80,200,200,0.11);
+    transform: translateY(-6px) scale(1.03);
+}
+.produto img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 0.7rem;
+}
+.produto h2 {
+    font-size: 1.15rem;
+    margin: 0.5rem 0 0.3rem 0;
+    color: #333;
+    text-align: center;
+}
+.produto p {
+    font-size: 0.97rem;
+    color: #222;
+    margin-bottom: 0.4rem;
+    text-align: center;
+}
+.preco {
+    font-size: 1.08rem;
+    font-weight: 500;
+    margin-bottom: 0.65rem;
+    color: #212121;
+}
+.preco del {
+    color: #888;
+    margin-right: 0.4rem;
+    font-size: 0.98em;
+}
+.produto button {
+    padding: 0.55rem 1.3rem;
+    background: #4ecdc4;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: auto;
+    transition: background 0.19s, color 0.19s;
+}
+.produto button:hover {
+    background: #222;
+    color: #4ecdc4;
+}
+footer {
+    background: #232323;
+    color: #fff;
+    text-align: center;
+    padding: 1.2rem 0 1rem 0;
+    font-size: 1.08rem;
+    margin-top: 3rem;
+    letter-spacing: 1px;
+}
+@media (max-width: 900px) {
+    .produtos {
+        gap: 1.2rem;
+    }
+    .produto {
+        width: 44vw;
+        min-width: 200px;
+        max-width: 310px;
+    }
+}
+@media (max-width: 650px) {
+    header h1 {
+        font-size: 1.3rem;
+    }
+    main {
+        padding: 0 0.4rem;
+    }
+    .desconto-banner {
+        flex-direction: column;
+        gap: 1.1rem;
+        text-align: center;
+    }
+    .produtos {
+        gap: 0.7rem;
+    }
+    .produto {
+        width: 93vw;
+        max-width: 99vw;
+    }
+    .feedbacks-container {
+        flex-direction: column;
+        gap: 1.3rem;
+    }
+}
+.contato {
+    background: #e9f7f7;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(80,200,200,0.04);
+    padding: 2rem 1.5rem;
+    margin-bottom: 3.5rem;
+}
+.contato-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    align-items: flex-start;
+}
+.contato-info {
+    min-width: 220px;
+    font-size: 1.05rem;
+    color: #232323;
+    background: #fff;
+    border-radius: 8px;
+    padding: 1.2rem;
+    box-shadow: 0 1px 6px rgba(80,200,200,0.05);
+}
+.contato-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    min-width: 240px;
+    background: #fff;
+    border-radius: 8px;
+    padding: 1.2rem;
+    box-shadow: 0 1px 6px rgba(80,200,200,0.05);
+}
+.contato-form input, .contato-form textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border-radius: 6px;
+    border: 1px solid #c1e4e4;
+    font-size: 1rem;
+}
+.contato-form button {
+    background: #4ecdc4;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.7rem 0;
+    font-weight: bold;
+    font-size: 1.07rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.contato-form button:hover {
+    background: #222;
+    color: #4ecdc4;
+}
